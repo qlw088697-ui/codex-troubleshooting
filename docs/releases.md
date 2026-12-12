@@ -7,6 +7,7 @@
 
 | 版本 | 发布日期 | 预发布 | 说明 |
 |---|---|---|---|
+| [rust-v0.177.3](https://github.com/openai/codex/releases/tag/rust-v0.177.3) | 2026-12-11 |  | 0.177.3 |
 | [rust-v0.177.1](https://github.com/openai/codex/releases/tag/rust-v0.177.1) | 2026-12-11 |  | 0.177.1 |
 | [rust-v0.176.1](https://github.com/openai/codex/releases/tag/rust-v0.176.1) | 2026-12-11 |  | 0.176.1 |
 | [rust-v0.178.0-alpha.3](https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3) | 2026-12-11 | 是 | 0.178.0-alpha.3 |
@@ -56,4 +57,3 @@
 | [rust-v0.176.0-alpha.16](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16) | 2026-12-05 | 是 | 0.176.0-alpha.16 |
 | [rust-v0.176.0-alpha.15](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.15) | 2026-12-05 | 是 | 0.176.0-alpha.15 |
 | [rust-v0.176.0-alpha.14](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14) | 2026-12-05 | 是 | 0.176.0-alpha.14 |
-| [rust-v0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) | 2026-12-04 |  | 0.174.0 |
